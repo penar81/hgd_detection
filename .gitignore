@@ -1,0 +1,46 @@
+# Environnements Python
+envs/
+venv/
+.venv/
+*/env/
+*/venv/
+
+# Conda
+*.conda
+*.ipynb_checkpoints
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# VS Code
+.vscode/
+
+# Config locale
+.python-version
+
+# Données lourdes
+data/
+results/
+external/
+
+# TensorFlow / PyTorch artefacts
+*.tfrecord
+*.ckpt
+*.pb
+*.pth
+*.pt
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
